@@ -1,4 +1,4 @@
-# VeriCert
+﻿# VeriCert
 
 **Blockchain-based academic credential verification.**
 *Trust the record. Verify the document.*
@@ -29,7 +29,7 @@ Select PDF  ->  browser computes SHA-256 fingerprint  ->  site asks the smart co
 | Contract address | `0x33361728406A39c4C2964DfC80F000d4158C7679` |
 | Explorer | https://sepolia.etherscan.io/address/0x33361728406A39c4C2964DfC80F000d4158C7679 |
 | Website (Vercel) | https://veri-cert-a5v2zbnbr-team-23-bb88.vercel.app |
-| Repository | https://github.com/mynameismkr/VeriCert |
+| Repository | https://github.com/tanzirrabby/VeriCert-main |
 | IPFS | Not implemented (listed under future work) |
 
 ## 3. User roles
