@@ -228,4 +228,4 @@ Its modular architecture provides a foundation for future development and instit
 
 **VeriCert — Trust the record. Verify the document.**
 
-Developed by Team 23.
+

@@ -156,4 +156,4 @@ VeriCert is developed for academic and educational purposes. It should not be us
 
 **VeriCert — Trust the record. Verify the document.**
 
-Developed by Team 23.
+

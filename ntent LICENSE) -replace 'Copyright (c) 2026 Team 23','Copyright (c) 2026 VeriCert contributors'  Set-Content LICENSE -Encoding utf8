@@ -1,0 +1,14 @@
+[35mLICENSE[m[36m:[m[32m3[m[36m:[mCopyright (c) 2026 [1;31mTeam 23[m
+[35mREADME.md[m[36m:[m[32m31[m[36m:[m| Website (Vercel) | https://veri-cert-a5v2zbnbr-[1;31mteam-23[m-bb88.vercel.app |
+[35mREADME.md[m[36m:[m[32m206[m[36m:[m**[1;31mTeam 23[m**
+[35mREADME.md[m[36m:[m[32m210[m[36m:[m| [1;31mRaffy[m Md [1;31mMehedi[m Khan | Project development, blockchain integration and deployment |
+[35mREADME.md[m[36m:[m[32m211[m[36m:[m| [1;31mIslam[m [1;31mTanvir[m AL | *Add contribution* |
+[35mREADME.md[m[36m:[m[32m221[m[36m:[m*VeriCert. Trust the record. Verify the document. Developed by [1;31mTeam 23[m.*
+[35mSECURITY.md[m[36m:[m[32m159[m[36m:[mDeveloped by [1;31mTeam 23[m.
+[35mdocs/architecture.md[m[36m:[m[32m231[m[36m:[mDeveloped by [1;31mTeam 23[m.
+[35mfrontend/package-lock.json[m[36m:[m[32m18[m[36m:[m    "node_modules/@ad[1;31mraffy[m/ens-normalize": {
+[35mfrontend/package-lock.json[m[36m:[m[32m20[m[36m:[m      "resolved": "https://registry.npmjs.org/@ad[1;31mraffy[m/ens-normalize/-/ens-normalize-1.11.1.tgz",
+[35mfrontend/package-lock.json[m[36m:[m[32m925[m[36m:[m        "@ad[1;31mraffy[m/ens-normalize": "^1.11.0",
+[35mpackage-lock.json[m[36m:[m[32m25[m[36m:[m    "node_modules/@ad[1;31mraffy[m/ens-normalize": {
+[35mpackage-lock.json[m[36m:[m[32m27[m[36m:[m      "resolved": "https://registry.npmjs.org/@ad[1;31mraffy[m/ens-normalize/-/ens-normalize-1.10.1.tgz",
+[35mpackage-lock.json[m[36m:[m[32m1787[m[36m:[m        "@ad[1;31mraffy[m/ens-normalize": "1.10.1",
