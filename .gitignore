@@ -1,0 +1,15 @@
+node_modules/
+.env
+.env.*
+!.env.example
+artifacts/
+cache/
+.next/
+coverage/
+.vercel/
+etherscan-input.json
+/init/
+# Local-only files
+deployment.backup-*.json
+.DS_Store
+hardhat.verify.config.js
